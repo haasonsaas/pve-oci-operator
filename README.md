@@ -1,3 +1,8 @@
+# Archived
+
+This repository has moved into the `haasonsaas/homelab` monorepo under
+`experiments/pve-oci-operator`. New changes should be made there.
+
 # pve-oci-operator
 
 A lightweight Go controller that keeps Proxmox VE LXC containers in sync with declarative service specs and OCI image tags/digests. It resolves desired images from a registry, compares them with the currently running CTs, and performs safe rollouts (with optional rollback) via the Proxmox `pct` CLI.
